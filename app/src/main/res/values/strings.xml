@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ControlLuzJarbis</string>
+    <string name="estado_conectado">Estado: Conectado a %1$s</string>
+    <string name="estado_error">Estado: Error de conexión</string>
+    <string name="lampara_encendida_simulado">Lámpara: ENCENDIDA (Simulado)</string>
+    <string name="lampara_apagada_simulado">Lámpara: APAGADA (Simulado)</string>
+    <string name="lampara_estado_info">Lámpara: %1$s | LDR: %2$s</string>
+</resources>
