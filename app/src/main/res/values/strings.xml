@@ -5,4 +5,14 @@
     <string name="lampara_encendida_simulado">Lámpara: ENCENDIDA (Simulado)</string>
     <string name="lampara_apagada_simulado">Lámpara: APAGADA (Simulado)</string>
     <string name="lampara_estado_info">Lámpara: %1$s | LDR: %2$s</string>
+    <string name="estado_reconectando">Estado: Reconectando a %1$s (intento %2$d)…</string>
+    <string name="estado_reintento_programado">Estado: Conexión perdida, reintento en 5 s</string>
+    <string name="login_modo_registro">Primera vez: crea tu usuario y contraseña</string>
+    <string name="login_modo_ingreso">Ingresa con tu usuario</string>
+    <string name="login_registrar">Registrar</string>
+    <string name="login_ingresar">Ingresar</string>
+    <string name="login_error_vacio">Escribe usuario y contraseña</string>
+    <string name="login_error_corta">La contraseña debe tener al menos 4 caracteres</string>
+    <string name="login_error_credenciales">Usuario o contraseña incorrectos</string>
+    <string name="historial_vacio">Todavía no hay registros.</string>
 </resources>
